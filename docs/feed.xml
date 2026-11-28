@@ -4,68 +4,7 @@
     <title>My Merged Calendar Feed</title>
     <link></link>
     <description>Auto-generated daily from the Bay Port calendar and Arbiter sports schedule.</description>
-    <lastBuildDate>Fri, 27 Nov 2026 21:01:48 +0000</lastBuildDate>
-    <item>
-      <title>[Bay Port] Thanksgiving Recess — Fri Nov 27, 2026 (all day)</title>
-      <description>No additional details.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 -0600</pubDate>
-      <guid isPermaLink="false">17695453@bayport.hssdschools.org</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys Varsity Hockey @ Waunakee High School — Fri Nov 27, 2026 02:00 PM CST</title>
-      <description>Location:  2100 W Fairy Chasm Road, Milwaukee AL  53217 | Ends: Fri Nov 27, 2026 04:00 PM CST | Sport: Hockey
-Level: Boys Varsity
-Team: Bay Area Storm
-Site: Polly and Henry Uihlein Ice Arena
-Subsite: Uihlein Ice Arena
-</description>
-      <pubDate>Fri, 27 Nov 2026 20:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-101109891</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls Varsity Basketball @ Kettle Moraine High School — Fri Nov 27, 2026 03:30 PM CST</title>
-      <description>Location:  349 N. Oak Crest Dr., Wales WI  53183 | Ends: Fri Nov 27, 2026 05:00 PM CST | Sport: Basketball
-Level: Girls Varsity
-Team: Bay Port High School
-Site: Kettle Moraine High School
-Subsite: Gym
-</description>
-      <pubDate>Fri, 27 Nov 2026 21:30:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-105638366</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls Varsity Basketball @ Kettle Moraine High School — Fri Nov 27, 2026 07:00 PM CST</title>
-      <description>Location:  349 N. Oak Crest Dr., Wales WI  53183 | Ends: Fri Nov 27, 2026 08:30 PM CST | Sport: Basketball
-Level: Girls Varsity
-Team: Bay Port High School
-Site: Kettle Moraine High School
-Subsite: Gym
-</description>
-      <pubDate>Sat, 28 Nov 2026 01:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-101189074</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys JV Hockey — Sat Nov 28, 2026 12:01 AM CST</title>
-      <description>Location:  2100 W Fairy Chasm Road, Milwaukee AL  53217 | Sport: Hockey
-Level: Boys JV
-Team: Bay Area Storm
-Site: Polly and Henry Uihlein Ice Arena
-Subsite: Uihlein Ice Arena
-</description>
-      <pubDate>Sat, 28 Nov 2026 06:01:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-101109933</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys Varsity Hockey — Sat Nov 28, 2026 12:01 AM CST</title>
-      <description>Location:  2100 W Fairy Chasm Road, Milwaukee AL  53217 | Sport: Hockey
-Level: Boys Varsity
-Team: Bay Area Storm
-Site: Polly and Henry Uihlein Ice Arena
-Subsite: Uihlein Ice Arena
-</description>
-      <pubDate>Sat, 28 Nov 2026 06:01:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-101109899</guid>
-    </item>
+    <lastBuildDate>Sat, 28 Nov 2026 19:53:19 +0000</lastBuildDate>
     <item>
       <title>[Sports] Girls Varsity Basketball @ Wisconsin Lutheran High School — Sat Nov 28, 2026 05:15 PM CST</title>
       <description>Location:  (unknown) (unknown), (unknown) (unknown)  (unknown) | Ends: Sat Nov 28, 2026 06:45 PM CST | Sport: Basketball
@@ -167,6 +106,16 @@ Subsite: Alumni Gym
       <guid isPermaLink="false">GP-99100958</guid>
     </item>
     <item>
+      <title>[Sports] Girls Varsity Wrestling — Thu Dec 03, 2026 05:00 PM CST</title>
+      <description>Location:  (unknown) (unknown), (unknown) (unknown)  (unknown) | Ends: Thu Dec 03, 2026 08:30 PM CST | Sport: Wrestling
+Level: Girls Varsity
+Team: Bay Port High School
+Site: TBA
+</description>
+      <pubDate>Thu, 03 Dec 2026 23:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-98068981</guid>
+    </item>
+    <item>
       <title>[Sports] Girls Varsity Wrestling @ Bonduel High School — Thu Dec 03, 2026 05:00 PM CST</title>
       <description>Location:  400 Green Bay Street Po Box 310, Bonduel WI  54107 | Ends: Thu Dec 03, 2026 08:30 PM CST | Sport: Wrestling
 Level: Girls Varsity
@@ -176,16 +125,6 @@ Subsite: High School Gym
 </description>
       <pubDate>Thu, 03 Dec 2026 23:00:00 +0000</pubDate>
       <guid isPermaLink="false">GP-105565233</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls Varsity Wrestling — Thu Dec 03, 2026 05:00 PM CST</title>
-      <description>Location:  (unknown) (unknown), (unknown) (unknown)  (unknown) | Ends: Thu Dec 03, 2026 08:30 PM CST | Sport: Wrestling
-Level: Girls Varsity
-Team: Bay Port High School
-Site: TBA
-</description>
-      <pubDate>Thu, 03 Dec 2026 23:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-98068981</guid>
     </item>
     <item>
       <title>[Sports] Boys JV Wrestling vs Neenah High School — Thu Dec 03, 2026 06:00 PM CST</title>
@@ -2280,6 +2219,122 @@ Subsite: Gym
 </description>
       <pubDate>Mon, 25 Jan 2027 23:30:00 +0000</pubDate>
       <guid isPermaLink="false">GP-100164987</guid>
+    </item>
+    <item>
+      <title>[Sports] Coed Varsity Hockey - Adapted vs Appleton West High School — Tue Jan 26, 2027 04:00 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Tue Jan 26, 2027 05:00 PM CST | Sport: Hockey - Adapted
+Level: Coed Varsity
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Main Court (1-3)
+</description>
+      <pubDate>Tue, 26 Jan 2027 22:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-102486706</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Hockey @ Fox Cities Stars — Tue Jan 26, 2027 05:00 PM CST</title>
+      <description>Location:  5000 W Champion Drive, Grand Chute WI  54913 | Ends: Tue Jan 26, 2027 06:30 PM CST | Sport: Hockey
+Level: Boys JV
+Team: Bay Area Storm
+Site: Champion Center
+Subsite: Main Rink
+</description>
+      <pubDate>Tue, 26 Jan 2027 23:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-101112482</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Varsity Swimming vs Coop - Green Bay Southwest High School + 3 Others — Tue Jan 26, 2027 05:30 PM CST</title>
+      <description>Location:  2700 Lineville Rd, Green Bay WI  54313 | Ends: Tue Jan 26, 2027 07:30 PM CST | Sport: Swimming
+Level: Boys Varsity
+Team: Bay Port High School
+Site: Lineville Intermediate
+Subsite: Lineville Pool
+</description>
+      <pubDate>Tue, 26 Jan 2027 23:30:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99591420</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV2 Basketball @ Ashwaubenon High School — Tue Jan 26, 2027 05:40 PM CST</title>
+      <description>Location:  2391 S Ridge Rd, Ashwaubenon WI  54304 | Ends: Tue Jan 26, 2027 07:10 PM CST | Sport: Basketball
+Level: Boys JV2
+Team: Bay Port High School
+Site: Ashwaubenon High School
+Subsite: Auxillary Gym
+</description>
+      <pubDate>Tue, 26 Jan 2027 23:40:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99650094</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls JV2 Basketball vs Neenah High School — Tue Jan 26, 2027 05:40 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Tue Jan 26, 2027 06:55 PM CST | Sport: Basketball
+Level: Girls JV2
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Court 4
+</description>
+      <pubDate>Tue, 26 Jan 2027 23:40:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-105814197</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Basketball @ Ashwaubenon High School — Tue Jan 26, 2027 05:45 PM CST</title>
+      <description>Location:  2391 S Ridge Rd, Ashwaubenon WI  54304 | Ends: Tue Jan 26, 2027 07:15 PM CST | Sport: Basketball
+Level: Boys JV
+Team: Bay Port High School - JV1
+Site: Ashwaubenon High School
+Subsite: Fieldhouse - All 
+</description>
+      <pubDate>Tue, 26 Jan 2027 23:45:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99650099</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls JV Basketball vs Ashwaubenon High School - JV1 — Tue Jan 26, 2027 05:45 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Tue Jan 26, 2027 07:45 PM CST | Sport: Basketball
+Level: Girls JV
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Court 1
+</description>
+      <pubDate>Tue, 26 Jan 2027 23:45:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654330</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Varsity Basketball @ Ashwaubenon High School — Tue Jan 26, 2027 07:00 PM CST</title>
+      <description>Location:  2391 S Ridge Rd, Ashwaubenon WI  54304 | Ends: Tue Jan 26, 2027 09:30 PM CST | Sport: Basketball
+Level: Boys Varsity
+Team: Bay Port High School
+Site: Ashwaubenon High School
+Subsite: Fieldhouse - All 
+</description>
+      <pubDate>Wed, 27 Jan 2027 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654032</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Varsity Hockey @ Fox Cities Stars — Tue Jan 26, 2027 07:00 PM CST</title>
+      <description>Location:  5000 W Champion Drive, Grand Chute WI  54913 | Ends: Tue Jan 26, 2027 08:30 PM CST | Sport: Hockey
+Level: Boys Varsity
+Team: Bay Area Storm
+Site: Champion Center
+Subsite: Main Rink
+</description>
+      <pubDate>Wed, 27 Jan 2027 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-101112474</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls Varsity Basketball vs Ashwaubenon High School — Tue Jan 26, 2027 07:00 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Tue Jan 26, 2027 09:00 PM CST | Sport: Basketball
+Level: Girls Varsity
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Court 1
+</description>
+      <pubDate>Wed, 27 Jan 2027 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654737</guid>
+    </item>
+    <item>
+      <title>[Bay Port] Pirate Time Choice — Wed Jan 27, 2027 (all day)</title>
+      <description>No additional details.</description>
+      <pubDate>Wed, 27 Jan 2027 00:00:00 -0600</pubDate>
+      <guid isPermaLink="false">17695669@bayport.hssdschools.org</guid>
     </item>
   </channel>
 </rss>
