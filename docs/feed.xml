@@ -4,7 +4,7 @@
     <title>My Merged Calendar Feed</title>
     <link></link>
     <description>Auto-generated daily from the Bay Port calendar and Arbiter sports schedule.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 20:21:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:45:41 +0000</lastBuildDate>
     <item>
       <title>[Sports] Boys JV Basketball @ Stevens Point Area Senior High - JV3 — Tue Dec 01, 2026 05:30 PM CST</title>
       <description>Location:  2000 Polk Street, Stevens Point WI  54481 | Ends: Tue Dec 01, 2026 07:00 PM CST | Sport: Basketball
@@ -138,14 +138,14 @@ Subsite: Rink 1
       <guid isPermaLink="false">GP-99604597</guid>
     </item>
     <item>
-      <title>[Sports] Girls Varsity Hockey vs Arrowhead High School — Fri Dec 04, 2026 05:30 PM CST</title>
-      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Ends: Fri Dec 04, 2026 07:30 PM CST | Sport: Hockey
+      <title>[Sports] Girls Varsity Hockey vs Arrowhead High School — Fri Dec 04, 2026 05:00 PM CST</title>
+      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Ends: Fri Dec 04, 2026 07:00 PM CST | Sport: Hockey
 Level: Girls Varsity
 Team: Bay Area Ice Bears
 Site: Cornerstone Community Center
 Subsite: Rink 3
 </description>
-      <pubDate>Fri, 04 Dec 2026 23:30:00 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 23:00:00 +0000</pubDate>
       <guid isPermaLink="false">GP-100059035</guid>
     </item>
     <item>
@@ -171,6 +171,17 @@ Subsite: Rink 1
       <guid isPermaLink="false">GP-101918573</guid>
     </item>
     <item>
+      <title>[Sports] Girls JV Hockey vs Arrowhead High School — Fri Dec 04, 2026 07:00 PM CST</title>
+      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Ends: Fri Dec 04, 2026 09:00 PM CST | Sport: Hockey
+Level: Girls JV
+Team: Bay Area Ice Bears
+Site: Cornerstone Community Center
+Subsite: Rink 3
+</description>
+      <pubDate>Sat, 05 Dec 2026 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-100059036</guid>
+    </item>
+    <item>
       <title>[Sports] Girls Varsity Basketball @ Sheboygan North High School — Fri Dec 04, 2026 07:00 PM CST</title>
       <description>Location:  2926 North 10th Street, Sheboygan WI  53083 | Ends: Fri Dec 04, 2026 09:00 PM CST | Sport: Basketball
 Level: Girls Varsity
@@ -180,17 +191,6 @@ Subsite: Fieldhouse
 </description>
       <pubDate>Sat, 05 Dec 2026 01:00:00 +0000</pubDate>
       <guid isPermaLink="false">GP-99654680</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls JV Hockey vs Arrowhead High School — Fri Dec 04, 2026 07:30 PM CST</title>
-      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Ends: Fri Dec 04, 2026 09:30 PM CST | Sport: Hockey
-Level: Girls JV
-Team: Bay Area Ice Bears
-Site: Cornerstone Community Center
-Subsite: Rink 3
-</description>
-      <pubDate>Sat, 05 Dec 2026 01:30:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-100059036</guid>
     </item>
     <item>
       <title>[Sports] Girls Varsity Wrestling @ Kimberly High School — Sat Dec 05, 2026 08:00 AM CST</title>
@@ -362,6 +362,17 @@ Site: Bay Port High School
 </description>
       <pubDate>Thu, 10 Dec 2026 22:15:00 +0000</pubDate>
       <guid isPermaLink="false">GP-100705302</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls JV2 Basketball @ Neenah High School — Thu Dec 10, 2026 04:30 PM CST</title>
+      <description>Location:  500 Rocket Way, Neenah WI  54956 | Ends: Thu Dec 10, 2026 05:45 PM CST | Sport: Basketball
+Level: Girls JV2
+Team: Bay Port High School
+Site: Neenah High School
+Subsite: Practice Gym - Court 1
+</description>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-105881187</guid>
     </item>
     <item>
       <title>[Sports] Boys JV Hockey @ Stevens Point Area Senior High — Thu Dec 10, 2026 05:00 PM CST</title>
@@ -546,15 +557,26 @@ Subsite: Heck Family Community Pool
       <guid isPermaLink="false">GP-103639483</guid>
     </item>
     <item>
-      <title>[Sports] Girls JV Hockey vs Metro Lynx — Sat Dec 12, 2026 04:30 PM CST</title>
-      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Ends: Sat Dec 12, 2026 06:30 PM CST | Sport: Hockey
+      <title>[Sports] Girls JV Hockey vs Metro Lynx — Sat Dec 12, 2026 02:00 PM CST</title>
+      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Ends: Sat Dec 12, 2026 04:00 PM CST | Sport: Hockey
 Level: Girls JV
 Team: Bay Area Ice Bears
 Site: Cornerstone Community Center
 Subsite: Rink 1
 </description>
-      <pubDate>Sat, 12 Dec 2026 22:30:00 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 20:00:00 +0000</pubDate>
       <guid isPermaLink="false">GP-100896058</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls Varsity Hockey vs Metro Lynx — Sat Dec 12, 2026 04:00 PM CST</title>
+      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Ends: Sat Dec 12, 2026 06:00 PM CST | Sport: Hockey
+Level: Girls Varsity
+Team: Bay Area Ice Bears
+Site: Cornerstone Community Center
+Subsite: Rink 1
+</description>
+      <pubDate>Sat, 12 Dec 2026 22:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-103770155</guid>
     </item>
     <item>
       <title>[Sports] Boys JV Hockey vs Co-op Sheboygan Red Raiders — Sat Dec 12, 2026 05:30 PM CST</title>
@@ -566,17 +588,6 @@ Subsite: Rink 3
 </description>
       <pubDate>Sat, 12 Dec 2026 23:30:00 +0000</pubDate>
       <guid isPermaLink="false">GP-101110556</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls Varsity Hockey vs Metro Lynx — Sat Dec 12, 2026 06:30 PM CST</title>
-      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Ends: Sat Dec 12, 2026 08:30 PM CST | Sport: Hockey
-Level: Girls Varsity
-Team: Bay Area Ice Bears
-Site: Cornerstone Community Center
-Subsite: Rink 1
-</description>
-      <pubDate>Sun, 13 Dec 2026 00:30:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-103770155</guid>
     </item>
     <item>
       <title>[Sports] Boys Varsity Hockey vs Co-op Sheboygan Red Raiders — Sat Dec 12, 2026 07:30 PM CST</title>
@@ -1029,17 +1040,6 @@ Subsite: Rink 4
     </item>
     <item>
       <title>[Sports] Boys JV Hockey — Mon Dec 28, 2026 12:01 AM CST</title>
-      <description>Location:  5000 W Champion Drive, Grand Chute WI  54913 | Sport: Hockey
-Level: Boys JV
-Team: Bay Area Storm
-Site: Champion Center
-Subsite: Main Rink
-</description>
-      <pubDate>Mon, 28 Dec 2026 06:01:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-101110946</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys JV Hockey — Mon Dec 28, 2026 12:01 AM CST</title>
       <description>Location:  (unknown) (unknown), (unknown) (unknown)  (unknown) | Sport: Hockey
 Level: Boys JV
 Team: Bay Area Storm
@@ -1048,6 +1048,17 @@ Subsite: TBA
 </description>
       <pubDate>Mon, 28 Dec 2026 06:01:00 +0000</pubDate>
       <guid isPermaLink="false">GP-101585570</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Hockey — Mon Dec 28, 2026 12:01 AM CST</title>
+      <description>Location:  5000 W Champion Drive, Grand Chute WI  54913 | Sport: Hockey
+Level: Boys JV
+Team: Bay Area Storm
+Site: Champion Center
+Subsite: Main Rink
+</description>
+      <pubDate>Mon, 28 Dec 2026 06:01:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-101110946</guid>
     </item>
     <item>
       <title>[Sports] Boys Varsity Hockey — Mon Dec 28, 2026 12:01 AM CST</title>
@@ -1487,6 +1498,17 @@ Subsite: Rink 1
       <guid isPermaLink="false">GP-101112310</guid>
     </item>
     <item>
+      <title>[Sports] Girls JV Hockey vs Central Wisconsin Storm — Tue Jan 12, 2027 04:30 PM CST</title>
+      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Ends: Tue Jan 12, 2027 06:00 PM CST | Sport: Hockey
+Level: Girls JV
+Team: Bay Area Ice Bears
+Site: Cornerstone Community Center
+Subsite: Rink 4
+</description>
+      <pubDate>Tue, 12 Jan 2027 22:30:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-102762927</guid>
+    </item>
+    <item>
       <title>[Sports] Boys Varsity Swimming vs Sheboygan North — Tue Jan 12, 2027 05:30 PM CST</title>
       <description>Location:  2700 Lineville Rd, Green Bay WI  54313 | Ends: Tue Jan 12, 2027 07:30 PM CST | Sport: Swimming
 Level: Boys Varsity
@@ -1573,17 +1595,6 @@ Subsite: Rink 1
 </description>
       <pubDate>Wed, 13 Jan 2027 01:00:00 +0000</pubDate>
       <guid isPermaLink="false">GP-102762960</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls JV Hockey vs Central Wisconsin Storm — Tue Jan 12, 2027 08:30 PM CST</title>
-      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Ends: Tue Jan 12, 2027 10:00 PM CST | Sport: Hockey
-Level: Girls JV
-Team: Bay Area Ice Bears
-Site: Cornerstone Community Center
-Subsite: Rink 1
-</description>
-      <pubDate>Wed, 13 Jan 2027 02:30:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-102762927</guid>
     </item>
     <item>
       <title>[Bay Port] Finals — Wed Jan 13, 2027 (all day)</title>
@@ -2319,6 +2330,160 @@ Subsite: Gym - Court 1
       <description>No additional details.</description>
       <pubDate>Thu, 28 Jan 2027 00:00:00 -0600</pubDate>
       <guid isPermaLink="false">17695299@bayport.hssdschools.org</guid>
+    </item>
+    <item>
+      <title>[Sports] Coed Varsity Hockey - Adapted @ Oshkosh West High School — Thu Jan 28, 2027 04:00 PM CST</title>
+      <description>Location:  375 N Eagle St, Oshkosh WI  54902 | Ends: Thu Jan 28, 2027 06:00 PM CST | Sport: Hockey - Adapted
+Level: Coed Varsity
+Team: Bay Port High School
+Site: Oshkosh West High School
+Subsite: Gymnasiums (All)
+</description>
+      <pubDate>Thu, 28 Jan 2027 22:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-102538043</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls Varsity Hockey @ Fond Du Lac High School — Thu Jan 28, 2027 05:00 PM CST</title>
+      <description>Location:  Fond du Lac Ave, Fond Du Lac WI  54935 | Ends: Thu Jan 28, 2027 07:00 PM CST | Sport: Hockey
+Level: Girls Varsity
+Team: Bay Area Ice Bears
+Site: Blue Line Family Ice Center
+Subsite: Rink A
+</description>
+      <pubDate>Thu, 28 Jan 2027 23:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-103422726</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Wrestling vs Manitowoc Lincoln High School - JV1 — Thu Jan 28, 2027 06:00 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Thu Jan 28, 2027 08:00 PM CST | Sport: Wrestling
+Level: Boys JV
+Team: Bay Port High School - JV1
+Site: Bay Port High School
+Subsite: Gym - Main Court (1-3)
+</description>
+      <pubDate>Fri, 29 Jan 2027 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99592834</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Varsity Wrestling vs Manitowoc Lincoln High School — Thu Jan 28, 2027 06:30 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Thu Jan 28, 2027 08:30 PM CST | Sport: Wrestling
+Level: Boys Varsity
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Main Court (1-3)
+</description>
+      <pubDate>Fri, 29 Jan 2027 00:30:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99592882</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls JV Hockey @ Fond Du Lac High School — Thu Jan 28, 2027 07:00 PM CST</title>
+      <description>Location:  Fond du Lac Ave, Fond Du Lac WI  54935 | Ends: Thu Jan 28, 2027 09:00 PM CST | Sport: Hockey
+Level: Girls JV
+Team: Bay Area Ice Bears
+Site: Blue Line Family Ice Center
+Subsite: Rink A
+</description>
+      <pubDate>Fri, 29 Jan 2027 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-103458835</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Hockey @ Muskego High School — Fri Jan 29, 2027 04:00 PM CST</title>
+      <description>Location:  W185 S8750 Racine Ave, Muskego WI  53150 | Ends: Fri Jan 29, 2027 06:00 PM CST | Sport: Hockey
+Level: Boys JV
+Team: Bay Area Storm
+Site: Muskego High School
+Subsite: Wilson Park Arena
+</description>
+      <pubDate>Fri, 29 Jan 2027 22:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-101112567</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls Varsity Wrestling @ Shawano Community — Fri Jan 29, 2027 04:00 PM CST</title>
+      <description>Location:  220 Cty Rd. B, Shawano WI  54166 | Ends: Fri Jan 29, 2027 10:00 PM CST | Sport: Wrestling
+Level: Girls Varsity
+Team: Bay Port High School
+Site: Shawano Community High School
+Subsite: Gym/All Courts
+</description>
+      <pubDate>Fri, 29 Jan 2027 22:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-101349773</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Basketball vs Green Bay Preble High School — Fri Jan 29, 2027 04:15 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Fri Jan 29, 2027 05:30 PM CST | Sport: Basketball
+Level: Boys JV
+Team: Bay Port High School - JV3
+Site: Bay Port High School
+Subsite: Gym - Court 4
+</description>
+      <pubDate>Fri, 29 Jan 2027 22:15:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-105605873</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV2 Basketball vs Green Bay Preble High School — Fri Jan 29, 2027 05:40 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Fri Jan 29, 2027 07:40 PM CST | Sport: Basketball
+Level: Boys JV2
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Court 4
+</description>
+      <pubDate>Fri, 29 Jan 2027 23:40:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99650108</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Basketball vs Green Bay Preble High School — Fri Jan 29, 2027 05:45 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Fri Jan 29, 2027 07:45 PM CST | Sport: Basketball
+Level: Boys JV
+Team: Bay Port High School - JV1
+Site: Bay Port High School
+Subsite: Gym - Court 1
+</description>
+      <pubDate>Fri, 29 Jan 2027 23:45:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99650111</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls JV Basketball @ Green Bay Preble High School — Fri Jan 29, 2027 05:45 PM CST</title>
+      <description>Location:  2222 Deckner Ave, Green Bay Wisconsin  54302 | Ends: Fri Jan 29, 2027 07:45 PM CST | Sport: Basketball
+Level: Girls JV
+Team: Bay Port High School
+Site: Green Bay Preble High School
+Subsite: Fieldhouse
+</description>
+      <pubDate>Fri, 29 Jan 2027 23:45:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654341</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Varsity Hockey @ Muskego High School — Fri Jan 29, 2027 06:00 PM CST</title>
+      <description>Location:  W185 S8750 Racine Ave, Muskego WI  53150 | Ends: Fri Jan 29, 2027 08:30 PM CST | Sport: Hockey
+Level: Boys Varsity
+Team: Bay Area Storm
+Site: Muskego High School
+Subsite: Wilson Park Arena
+</description>
+      <pubDate>Sat, 30 Jan 2027 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-101112552</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Varsity Basketball vs Green Bay Preble High School — Fri Jan 29, 2027 07:00 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Fri Jan 29, 2027 09:00 PM CST | Sport: Basketball
+Level: Boys Varsity
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Court 1
+</description>
+      <pubDate>Sat, 30 Jan 2027 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654040</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls Varsity Basketball @ Green Bay Preble High School — Fri Jan 29, 2027 07:00 PM CST</title>
+      <description>Location:  2222 Deckner Ave, Green Bay Wisconsin  54302 | Ends: Fri Jan 29, 2027 09:00 PM CST | Sport: Basketball
+Level: Girls Varsity
+Team: Bay Port High School
+Site: Green Bay Preble High School
+Subsite: Fieldhouse
+</description>
+      <pubDate>Sat, 30 Jan 2027 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654744</guid>
     </item>
   </channel>
 </rss>
