@@ -4,51 +4,7 @@
     <title>My Merged Calendar Feed</title>
     <link></link>
     <description>Auto-generated daily from the Bay Port calendar and Arbiter sports schedule.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 20:17:42 +0000</lastBuildDate>
-    <item>
-      <title>[Sports] Girls Varsity Wrestling @ Kimberly High School — Sat Dec 05, 2026 08:00 AM CST</title>
-      <description>Location:  1662 E Kennedy Ave, Kimberly WI  54136 | Ends: Sat Dec 05, 2026 07:00 PM CST | Sport: Wrestling
-Level: Girls Varsity
-Team: Bay Port High School
-Site: Kimberly High School
-Subsite: Gym
-</description>
-      <pubDate>Sat, 05 Dec 2026 14:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-102762878</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys Varsity Wrestling @ Luxemburg-Casco High School — Sat Dec 05, 2026 09:00 AM CST</title>
-      <description>Location:  512 Center Drive 512 Center Drive, Luxemburg WI  54217 | Ends: Sat Dec 05, 2026 05:00 PM CST | Sport: Wrestling
-Level: Boys Varsity
-Team: Bay Port High School
-Site: Luxemburg-Casco High School
-Subsite: High School - Gymnasium
-</description>
-      <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-102586019</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls Varsity Hockey @ Brookfield Glacier Girls Hockey — Sat Dec 05, 2026 02:15 PM CST</title>
-      <description>Location:  2810 N Calhoun Rd, Brookfield Wisconsin  53005 | Ends: Sat Dec 05, 2026 04:15 PM CST | Sport: Hockey
-Level: Girls Varsity
-Team: Bay Area Ice Bears
-Site: The Ponds of Brookfield Ice Arena
-Subsite: The Ponds of Brookfield Ice Arena
-</description>
-      <pubDate>Sat, 05 Dec 2026 20:15:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-103389433</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls JV Hockey @ Brookfield Glacier Girls Hockey — Sat Dec 05, 2026 04:15 PM CST</title>
-      <description>Location:  2810 N Calhoun Rd, Brookfield Wisconsin  53005 | Ends: Sat Dec 05, 2026 06:15 PM CST | Sport: Hockey
-Level: Girls JV
-Team: Bay Area Ice Bears
-Site: The Ponds of Brookfield Ice Arena
-Subsite: The Ponds of Brookfield Ice Arena
-</description>
-      <pubDate>Sat, 05 Dec 2026 22:15:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-103389494</guid>
-    </item>
+    <lastBuildDate>Sun, 06 Dec 2026 20:18:48 +0000</lastBuildDate>
     <item>
       <title>[Sports] Girls JV2 Basketball vs Appleton North High School — Mon Dec 07, 2026 05:40 PM CST</title>
       <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Mon Dec 07, 2026 06:55 PM CST | Sport: Basketball
@@ -2446,6 +2402,12 @@ Subsite: Rink 1
       <description>No additional details.</description>
       <pubDate>Wed, 03 Feb 2027 00:00:00 -0600</pubDate>
       <guid isPermaLink="false">17753179@bayport.hssdschools.org</guid>
+    </item>
+    <item>
+      <title>[Bay Port] Pirate Time Choice — Thu Feb 04, 2027 (all day)</title>
+      <description>No additional details.</description>
+      <pubDate>Thu, 04 Feb 2027 00:00:00 -0600</pubDate>
+      <guid isPermaLink="false">17753636@bayport.hssdschools.org</guid>
     </item>
   </channel>
 </rss>
