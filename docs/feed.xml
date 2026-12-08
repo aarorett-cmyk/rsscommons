@@ -4,29 +4,7 @@
     <title>My Merged Calendar Feed</title>
     <link></link>
     <description>Auto-generated daily from the Bay Port calendar and Arbiter sports schedule.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 20:18:48 +0000</lastBuildDate>
-    <item>
-      <title>[Sports] Girls JV2 Basketball vs Appleton North High School — Mon Dec 07, 2026 05:40 PM CST</title>
-      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Mon Dec 07, 2026 06:55 PM CST | Sport: Basketball
-Level: Girls JV2
-Team: Bay Port High School
-Site: Bay Port High School
-Subsite: Gym - Court 4
-</description>
-      <pubDate>Mon, 07 Dec 2026 23:40:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-105293250</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls JV Basketball vs Appleton North High School — Mon Dec 07, 2026 05:45 PM CST</title>
-      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Mon Dec 07, 2026 07:00 PM CST | Sport: Basketball
-Level: Girls JV
-Team: Bay Port High School
-Site: Bay Port High School
-Subsite: Gym - Main Court (1-3)
-</description>
-      <pubDate>Mon, 07 Dec 2026 23:45:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-99530181</guid>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 01:47:32 +0000</lastBuildDate>
     <item>
       <title>[Bay Port] Band Concert — Mon Dec 07, 2026 07:00 PM CST</title>
       <description>Location: PAC | Ends: Mon Dec 07, 2026 09:00 PM CST</description>
@@ -2408,6 +2386,133 @@ Subsite: Rink 1
       <description>No additional details.</description>
       <pubDate>Thu, 04 Feb 2027 00:00:00 -0600</pubDate>
       <guid isPermaLink="false">17753636@bayport.hssdschools.org</guid>
+    </item>
+    <item>
+      <title>[Sports] Coed Varsity Hockey - Adapted vs Oshkosh North High School — Thu Feb 04, 2027 04:00 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Thu Feb 04, 2027 05:00 PM CST | Sport: Hockey - Adapted
+Level: Coed Varsity
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Main Court (1-3)
+</description>
+      <pubDate>Thu, 04 Feb 2027 22:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-102486738</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Wrestling @ Pulaski High School - JV1 — Thu Feb 04, 2027 06:00 PM CST</title>
+      <description>Location:  1040 S Saint Augustine St, Pulaski WI  54162 | Ends: Thu Feb 04, 2027 08:00 PM CST | Sport: Wrestling
+Level: Boys JV
+Team: Bay Port High School - JV1
+Site: Pulaski High School
+Subsite: Pulaski High School - Fieldhouse All
+</description>
+      <pubDate>Fri, 05 Feb 2027 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99592839</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Varsity Wrestling @ Pulaski High School - Varsity — Thu Feb 04, 2027 06:30 PM CST</title>
+      <description>Location:  1040 S Saint Augustine St, Pulaski WI  54162 | Ends: Thu Feb 04, 2027 08:30 PM CST | Sport: Wrestling
+Level: Boys Varsity
+Team: Bay Port High School
+Site: Pulaski High School
+Subsite: Pulaski High School - Fieldhouse All
+</description>
+      <pubDate>Fri, 05 Feb 2027 00:30:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99592888</guid>
+    </item>
+    <item>
+      <title>[Bay Port] No School - Staff Only PD Day — Fri Feb 05, 2027 (all day)</title>
+      <description>No additional details.</description>
+      <pubDate>Fri, 05 Feb 2027 00:00:00 -0600</pubDate>
+      <guid isPermaLink="false">17753387@bayport.hssdschools.org</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls JV Hockey @ Chippewa Falls/Menomonie — Fri Feb 05, 2027 05:00 PM CST</title>
+      <description>Location:  800 Wilson Ave., Menominee Wisconsin  54751 | Ends: Fri Feb 05, 2027 06:30 PM CST | Sport: Hockey
+Level: Girls JV
+Team: Bay Area Ice Bears
+Site: Dunn County Ice Arena
+Subsite: Dunn County Ice Arena
+</description>
+      <pubDate>Fri, 05 Feb 2027 23:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99151501</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV2 Basketball @ Manitowoc Lincoln High School — Fri Feb 05, 2027 05:40 PM CST</title>
+      <description>Location:  1617 S 9th St, Manitowoc WI  54220 | Ends: Fri Feb 05, 2027 07:40 PM CST | Sport: Basketball
+Level: Boys JV2
+Team: Bay Port High School
+Site: XJFK Fieldhouse @ Manitowoc Lincoln High School 
+Subsite: JFK Auxiliary Gym
+</description>
+      <pubDate>Fri, 05 Feb 2027 23:40:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99650129</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls JV2 Basketball vs Manitowoc Lincoln High School — Fri Feb 05, 2027 05:40 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Fri Feb 05, 2027 07:40 PM CST | Sport: Basketball
+Level: Girls JV2
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Court 4
+</description>
+      <pubDate>Fri, 05 Feb 2027 23:40:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654355</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Basketball @ Manitowoc Lincoln High School - JV1 — Fri Feb 05, 2027 05:45 PM CST</title>
+      <description>Location:  1433 S 8th St, Manitowoc WI  54220 | Ends: Fri Feb 05, 2027 07:45 PM CST | Sport: Basketball
+Level: Boys JV
+Team: Bay Port High School - JV1
+Site: Manitowoc Lincoln High School
+Subsite: JFK Fieldhouse Main
+</description>
+      <pubDate>Fri, 05 Feb 2027 23:45:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99650133</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls JV Basketball vs Manitowoc Lincoln High School - JV1 — Fri Feb 05, 2027 05:45 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Fri Feb 05, 2027 07:45 PM CST | Sport: Basketball
+Level: Girls JV
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Court 1
+</description>
+      <pubDate>Fri, 05 Feb 2027 23:45:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654359</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Varsity Basketball @ Manitowoc Lincoln High School - Ships — Fri Feb 05, 2027 07:00 PM CST</title>
+      <description>Location:  1617 S 9th Street, Manitowoc WI  54220 | Ends: Fri Feb 05, 2027 09:00 PM CST | Sport: Basketball
+Level: Boys Varsity
+Team: Bay Port High School
+Site: Manitowoc Lincoln High School-JFK
+Subsite: JFK Fieldhouse Main
+</description>
+      <pubDate>Sat, 06 Feb 2027 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654052</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls Varsity Basketball vs Manitowoc Lincoln High School - Ships — Fri Feb 05, 2027 07:00 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Fri Feb 05, 2027 09:00 PM CST | Sport: Basketball
+Level: Girls Varsity
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Court 1
+</description>
+      <pubDate>Sat, 06 Feb 2027 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654755</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls Varsity Hockey @ Chippewa Falls High School — Fri Feb 05, 2027 07:00 PM CST</title>
+      <description>Location:  800 Wilson Ave., Menominee Wisconsin  54751 | Ends: Fri Feb 05, 2027 09:00 PM CST | Sport: Hockey
+Level: Girls Varsity
+Team: Bay Area Ice Bears
+Site: Dunn County Ice Arena
+Subsite: Dunn County Ice Arena
+</description>
+      <pubDate>Sat, 06 Feb 2027 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99151281</guid>
     </item>
   </channel>
 </rss>
