@@ -4,78 +4,12 @@
     <title>My Merged Calendar Feed</title>
     <link></link>
     <description>Auto-generated daily from the Bay Port calendar and Arbiter sports schedule.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 05:43:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:16:18 +0000</lastBuildDate>
     <item>
       <title>[Bay Port] Battle on the Bay Wrestling Tournament — Sat Dec 12, 2026 (all day)</title>
       <description>No additional details.</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 -0600</pubDate>
       <guid isPermaLink="false">17766826@bayport.hssdschools.org</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys Varsity Wrestling vs Escanaba High School — Sat Dec 12, 2026 08:00 AM CST</title>
-      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Sat Dec 12, 2026 08:00 PM CST | Sport: Wrestling
-Level: Boys Varsity
-Team: Bay Port High School
-Site: Bay Port High School
-Subsite: Gym All Courts
-</description>
-      <pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-98705213</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys JV Wrestling @ Luxemburg-Casco High School — Sat Dec 12, 2026 09:00 AM CST</title>
-      <description>Location:  512 Center Drive 512 Center Drive, Luxemburg WI  54217 | Ends: Sat Dec 12, 2026 05:00 PM CST | Sport: Wrestling
-Level: Boys JV
-Team: Bay Port High School - JV1
-Site: Luxemburg-Casco High School
-Subsite: High School - Gymnasium
-</description>
-      <pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-103435477</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys Varsity Swimming @ Rhinelander High School — Sat Dec 12, 2026 12:00 PM CST</title>
-      <description>Location:  665 Coolidge Ave, Rhinelander WI  54501 | Ends: Sat Dec 12, 2026 03:00 PM CST | Sport: Swimming
-Level: Boys Varsity
-Team: Bay Port High School
-Site: Rhinelander High School
-Subsite: Heck Family Community Pool
-</description>
-      <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-103639483</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls JV Hockey vs Metro Lynx — Sat Dec 12, 2026 02:00 PM CST</title>
-      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Ends: Sat Dec 12, 2026 04:00 PM CST | Sport: Hockey
-Level: Girls JV
-Team: Bay Area Ice Bears
-Site: Cornerstone Community Center
-Subsite: Rink 1
-</description>
-      <pubDate>Sat, 12 Dec 2026 20:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-100896058</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls Varsity Hockey vs Metro Lynx — Sat Dec 12, 2026 04:00 PM CST</title>
-      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Ends: Sat Dec 12, 2026 06:00 PM CST | Sport: Hockey
-Level: Girls Varsity
-Team: Bay Area Ice Bears
-Site: Cornerstone Community Center
-Subsite: Rink 1
-</description>
-      <pubDate>Sat, 12 Dec 2026 22:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-103770155</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys JV Hockey vs Co-op Sheboygan Red Raiders — Sat Dec 12, 2026 05:30 PM CST</title>
-      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Ends: Sat Dec 12, 2026 07:30 PM CST | Sport: Hockey
-Level: Boys JV
-Team: Bay Area Storm
-Site: Cornerstone Community Center
-Subsite: Rink 3
-</description>
-      <pubDate>Sat, 12 Dec 2026 23:30:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-101110556</guid>
     </item>
     <item>
       <title>[Sports] Boys Varsity Hockey vs Co-op Sheboygan Red Raiders — Sat Dec 12, 2026 07:30 PM CST</title>
@@ -2419,6 +2353,12 @@ Subsite: Gym - Court 1
 </description>
       <pubDate>Wed, 10 Feb 2027 01:00:00 +0000</pubDate>
       <guid isPermaLink="false">GP-99654761</guid>
+    </item>
+    <item>
+      <title>[Bay Port] Pirate Time Choice — Wed Feb 10, 2027 (all day)</title>
+      <description>No additional details.</description>
+      <pubDate>Wed, 10 Feb 2027 00:00:00 -0600</pubDate>
+      <guid isPermaLink="false">17767212@bayport.hssdschools.org</guid>
     </item>
   </channel>
 </rss>
