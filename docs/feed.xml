@@ -4,13 +4,7 @@
     <title>My Merged Calendar Feed</title>
     <link></link>
     <description>Auto-generated daily from the Bay Port calendar and Arbiter sports schedule.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 03:40:20 +0000</lastBuildDate>
-    <item>
-      <title>[Bay Port] Orchestra Concert — Mon Dec 14, 2026 07:00 PM CST</title>
-      <description>Ends: Mon Dec 14, 2026 09:00 PM CST</description>
-      <pubDate>Mon, 14 Dec 2026 19:00:00 -0600</pubDate>
-      <guid isPermaLink="false">17767029@bayport.hssdschools.org</guid>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 09:57:52 +0000</lastBuildDate>
     <item>
       <title>[Sports] Boys JV Basketball @ Green Bay Preble High School — Tue Dec 15, 2026 04:15 PM CST</title>
       <description>Location:  2222 Deckner Ave, Green Bay Wisconsin  54302 | Ends: Tue Dec 15, 2026 05:45 PM CST | Sport: Basketball
@@ -2392,6 +2386,106 @@ Subsite: Rink 1
 </description>
       <pubDate>Fri, 12 Feb 2027 01:00:00 +0000</pubDate>
       <guid isPermaLink="false">GP-101125348</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Hockey vs De Pere Voyagers Hockey Co-op — Fri Feb 12, 2027 12:01 AM CST</title>
+      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Sport: Hockey
+Level: Boys JV
+Team: Bay Area Storm
+Site: Cornerstone Community Center
+Subsite: All Rinks
+</description>
+      <pubDate>Fri, 12 Feb 2027 06:01:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-104083546</guid>
+    </item>
+    <item>
+      <title>[Bay Port] Sting Cancer Event — Fri Feb 12, 2027 05:00 PM CST</title>
+      <description>Ends: Fri Feb 12, 2027 07:00 PM CST</description>
+      <pubDate>Fri, 12 Feb 2027 17:00:00 -0600</pubDate>
+      <guid isPermaLink="false">17767226@bayport.hssdschools.org</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV2 Basketball vs Green Bay Southwest High School — Fri Feb 12, 2027 05:40 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Fri Feb 12, 2027 07:40 PM CST | Sport: Basketball
+Level: Boys JV2
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Court 4
+</description>
+      <pubDate>Fri, 12 Feb 2027 23:40:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99650146</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Basketball vs Green Bay Southwest High School — Fri Feb 12, 2027 05:45 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Fri Feb 12, 2027 07:45 PM CST | Sport: Basketball
+Level: Boys JV
+Team: Bay Port High School - JV1
+Site: Bay Port High School
+Subsite: Gym - Court 1
+</description>
+      <pubDate>Fri, 12 Feb 2027 23:45:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99650151</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls JV Basketball @ Green Bay Southwest High School — Fri Feb 12, 2027 05:45 PM CST</title>
+      <description>Location:  1331 Packerland Drive, Green Bay WI  54304 | Ends: Fri Feb 12, 2027 07:45 PM CST | Sport: Basketball
+Level: Girls JV
+Team: Bay Port High School
+Site: Green Bay Southwest High
+Subsite: Southwest Gym (All)
+</description>
+      <pubDate>Fri, 12 Feb 2027 23:45:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654377</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls JV2 Basketball @ Appleton North High School — Fri Feb 12, 2027 05:45 PM CST</title>
+      <description>Location:  5000 North Ballard Road, Appleton WI  54913 | Ends: Fri Feb 12, 2027 07:15 PM CST | Sport: Basketball
+Level: Girls JV2
+Team: Bay Port High School
+Site: Appleton North High School
+Subsite: Fieldhouse- Court 4
+</description>
+      <pubDate>Fri, 12 Feb 2027 23:45:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-105298400</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Varsity Basketball vs Green Bay Southwest High School — Fri Feb 12, 2027 07:00 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Fri Feb 12, 2027 09:00 PM CST | Sport: Basketball
+Level: Boys Varsity
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Court 1
+</description>
+      <pubDate>Sat, 13 Feb 2027 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654060</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls Varsity Basketball @ Green Bay Southwest High School — Fri Feb 12, 2027 07:00 PM CST</title>
+      <description>Location:  1331 Packerland Drive, Green Bay WI  54304 | Ends: Fri Feb 12, 2027 09:00 PM CST | Sport: Basketball
+Level: Girls Varsity
+Team: Bay Port High School
+Site: Green Bay Southwest High
+Subsite: Southwest Gym (All)
+</description>
+      <pubDate>Sat, 13 Feb 2027 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654766</guid>
+    </item>
+    <item>
+      <title>[Bay Port] Music Festival — Sat Feb 13, 2027 (all day)</title>
+      <description>No additional details.</description>
+      <pubDate>Sat, 13 Feb 2027 00:00:00 -0600</pubDate>
+      <guid isPermaLink="false">17767323@bayport.hssdschools.org</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Hockey vs De Pere Voyagers Hockey Co-op — Sat Feb 13, 2027 12:01 AM CST</title>
+      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Sport: Hockey
+Level: Boys JV
+Team: Bay Area Storm
+Site: Cornerstone Community Center
+Subsite: All Rinks
+</description>
+      <pubDate>Sat, 13 Feb 2027 06:01:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-104083568</guid>
     </item>
   </channel>
 </rss>
