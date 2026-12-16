@@ -4,7 +4,7 @@
     <title>My Merged Calendar Feed</title>
     <link></link>
     <description>Auto-generated daily from the Bay Port calendar and Arbiter sports schedule.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 05:50:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:58:27 +0000</lastBuildDate>
     <item>
       <title>[Bay Port] Pirate Time Homeroom — Wed Dec 16, 2026 (all day)</title>
       <description>No additional details.</description>
@@ -2365,6 +2365,17 @@ Subsite: All Rinks
 </description>
       <pubDate>Sat, 13 Feb 2027 06:01:00 +0000</pubDate>
       <guid isPermaLink="false">GP-104083568</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Hockey vs De Pere Voyagers Hockey Co-op — Sun Feb 14, 2027 12:01 AM CST</title>
+      <description>Location:  1640 Fernando Dr, De Pere WI  54115 | Sport: Hockey
+Level: Boys JV
+Team: Bay Area Storm
+Site: Cornerstone Community Center
+Subsite: All Rinks
+</description>
+      <pubDate>Sun, 14 Feb 2027 06:01:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-104083589</guid>
     </item>
   </channel>
 </rss>
