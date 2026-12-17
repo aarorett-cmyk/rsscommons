@@ -4,13 +4,7 @@
     <title>My Merged Calendar Feed</title>
     <link></link>
     <description>Auto-generated daily from the Bay Port calendar and Arbiter sports schedule.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 20:58:27 +0000</lastBuildDate>
-    <item>
-      <title>[Bay Port] Pirate Time Homeroom — Wed Dec 16, 2026 (all day)</title>
-      <description>No additional details.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 -0600</pubDate>
-      <guid isPermaLink="false">17767860@bayport.hssdschools.org</guid>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 17:51:53 +0000</lastBuildDate>
     <item>
       <title>[Bay Port] Pirate Time Choice — Thu Dec 17, 2026 (all day)</title>
       <description>No additional details.</description>
@@ -1969,6 +1963,17 @@ Subsite: Pulaski High School - Fieldhouse All
       <guid isPermaLink="false">17767434@bayport.hssdschools.org</guid>
     </item>
     <item>
+      <title>[Sports] Girls Varsity Wrestling @ Southern Door High School — Fri Feb 05, 2027 12:01 AM CST</title>
+      <description>Location:  2073 County DK, Brussels WI  54204 | Sport: Wrestling
+Level: Girls Varsity
+Team: Bay Port High School
+Site: Southern Door High School
+Subsite: Eagle Gym 
+</description>
+      <pubDate>Fri, 05 Feb 2027 06:01:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-106166073</guid>
+    </item>
+    <item>
       <title>[Sports] Girls JV Hockey @ Chippewa Falls/Menomonie — Fri Feb 05, 2027 05:00 PM CST</title>
       <description>Location:  800 Wilson Ave., Menominee Wisconsin  54751 | Ends: Fri Feb 05, 2027 06:30 PM CST | Sport: Hockey
 Level: Girls JV
@@ -1981,10 +1986,10 @@ Subsite: Dunn County Ice Arena
     </item>
     <item>
       <title>[Sports] Boys JV2 Basketball @ Manitowoc Lincoln High School — Fri Feb 05, 2027 05:40 PM CST</title>
-      <description>Location:  1617 S 9th St, Manitowoc WI  54220 | Ends: Fri Feb 05, 2027 07:40 PM CST | Sport: Basketball
+      <description>Location:  1617 S 9th Street, Manitowoc WI  54220 | Ends: Fri Feb 05, 2027 07:40 PM CST | Sport: Basketball
 Level: Boys JV2
 Team: Bay Port High School
-Site: XJFK Fieldhouse @ Manitowoc Lincoln High School 
+Site: Manitowoc Lincoln High School-JFK
 Subsite: JFK Auxiliary Gym
 </description>
       <pubDate>Fri, 05 Feb 2027 23:40:00 +0000</pubDate>
@@ -2003,10 +2008,10 @@ Subsite: Gym - Court 4
     </item>
     <item>
       <title>[Sports] Boys JV Basketball @ Manitowoc Lincoln High School - JV1 — Fri Feb 05, 2027 05:45 PM CST</title>
-      <description>Location:  1433 S 8th St, Manitowoc WI  54220 | Ends: Fri Feb 05, 2027 07:45 PM CST | Sport: Basketball
+      <description>Location:  1617 S 9th Street, Manitowoc WI  54220 | Ends: Fri Feb 05, 2027 07:45 PM CST | Sport: Basketball
 Level: Boys JV
 Team: Bay Port High School - JV1
-Site: Manitowoc Lincoln High School
+Site: Manitowoc Lincoln High School-JFK
 Subsite: JFK Fieldhouse Main
 </description>
       <pubDate>Fri, 05 Feb 2027 23:45:00 +0000</pubDate>
@@ -2365,6 +2370,17 @@ Subsite: All Rinks
 </description>
       <pubDate>Sat, 13 Feb 2027 06:01:00 +0000</pubDate>
       <guid isPermaLink="false">GP-104083568</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Varsity Wrestling @ Kaukauna High School — Sat Feb 13, 2027 10:00 AM CST</title>
+      <description>Location:  1701 County Road CE, Kaukauna Wisconsin  54130-3916 | Ends: Sat Feb 13, 2027 12:00 PM CST | Sport: Wrestling
+Level: Boys Varsity
+Team: Bay Port High School
+Site: Kaukauna High School
+Subsite: Main Gym
+</description>
+      <pubDate>Sat, 13 Feb 2027 16:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-106170541</guid>
     </item>
     <item>
       <title>[Sports] Boys JV Hockey vs De Pere Voyagers Hockey Co-op — Sun Feb 14, 2027 12:01 AM CST</title>
