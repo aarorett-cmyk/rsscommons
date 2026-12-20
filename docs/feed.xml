@@ -4,40 +4,7 @@
     <title>My Merged Calendar Feed</title>
     <link></link>
     <description>Auto-generated daily from the Bay Port calendar and Arbiter sports schedule.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 16:54:03 +0000</lastBuildDate>
-    <item>
-      <title>[Sports] Girls Varsity Wrestling @ Menasha High School - Varsity — Sat Dec 19, 2026 09:30 AM CST</title>
-      <description>Location:  420 7th St, Menasha WI  54952 | Ends: Sat Dec 19, 2026 05:30 PM CST | Sport: Wrestling
-Level: Girls Varsity
-Team: Bay Port High School
-Site: Menasha High School
-Subsite: Fieldhouse
-</description>
-      <pubDate>Sat, 19 Dec 2026 15:30:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-100960104</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys JV Wrestling @ Fond Du Lac High School — Sat Dec 19, 2026 10:00 AM CST</title>
-      <description>Location:  801 Campus Drive, Fond du Lac WI  54935 | Ends: Sat Dec 19, 2026 06:00 PM CST | Sport: Wrestling
-Level: Boys JV
-Team: Bay Port High School - JV1
-Site: Fond du Lac High School
-Subsite: Acuity Fieldhouse
-</description>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-103307836</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys Varsity Wrestling @ Fond Du Lac High School — Sat Dec 19, 2026 10:00 AM CST</title>
-      <description>Location:  801 Campus Drive, Fond du Lac WI  54935 | Ends: Sat Dec 19, 2026 04:00 PM CST | Sport: Wrestling
-Level: Boys Varsity
-Team: Bay Port High School
-Site: Fond du Lac High School
-Subsite: Acuity Fieldhouse
-</description>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-102901211</guid>
-    </item>
+    <lastBuildDate>Sun, 20 Dec 2026 17:08:33 +0000</lastBuildDate>
     <item>
       <title>[Sports] Boys JV2 Basketball vs Appleton North High School — Mon Dec 21, 2026 05:40 PM CST</title>
       <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Mon Dec 21, 2026 06:55 PM CST | Sport: Basketball
@@ -2337,6 +2304,12 @@ Subsite: Gym - Main Court (1-3)
       <description>No additional details.</description>
       <pubDate>Wed, 17 Feb 2027 00:00:00 -0600</pubDate>
       <guid isPermaLink="false">17774952@bayport.hssdschools.org</guid>
+    </item>
+    <item>
+      <title>[Bay Port] Pirate Time Choice — Thu Feb 18, 2027 (all day)</title>
+      <description>No additional details.</description>
+      <pubDate>Thu, 18 Feb 2027 00:00:00 -0600</pubDate>
+      <guid isPermaLink="false">17774858@bayport.hssdschools.org</guid>
     </item>
   </channel>
 </rss>
