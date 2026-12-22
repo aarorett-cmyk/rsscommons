@@ -4,40 +4,7 @@
     <title>My Merged Calendar Feed</title>
     <link></link>
     <description>Auto-generated daily from the Bay Port calendar and Arbiter sports schedule.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 20:59:22 +0000</lastBuildDate>
-    <item>
-      <title>[Sports] Boys JV2 Basketball vs Appleton North High School — Mon Dec 21, 2026 05:40 PM CST</title>
-      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Mon Dec 21, 2026 06:55 PM CST | Sport: Basketball
-Level: Boys JV2
-Team: Bay Port High School
-Site: Bay Port High School
-Subsite: Gym - Court 4
-</description>
-      <pubDate>Mon, 21 Dec 2026 23:40:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-99437390</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys JV Basketball vs Appleton North High School — Mon Dec 21, 2026 05:45 PM CST</title>
-      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Mon Dec 21, 2026 07:00 PM CST | Sport: Basketball
-Level: Boys JV
-Team: Bay Port High School - JV1
-Site: Bay Port High School
-Subsite: Gym - Main Court (1-3)
-</description>
-      <pubDate>Mon, 21 Dec 2026 23:45:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-99437389</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys Varsity Basketball vs Appleton North High School — Mon Dec 21, 2026 07:00 PM CST</title>
-      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Mon Dec 21, 2026 08:30 PM CST | Sport: Basketball
-Level: Boys Varsity
-Team: Bay Port High School
-Site: Bay Port High School
-Subsite: Gym - Main Court (1-3)
-</description>
-      <pubDate>Tue, 22 Dec 2026 01:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-99437387</guid>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 19:06:33 +0000</lastBuildDate>
     <item>
       <title>[Sports] Boys JV Basketball vs Freedom High School - JV 1 — Tue Dec 22, 2026 04:15 PM CST</title>
       <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Tue Dec 22, 2026 05:30 PM CST | Sport: Basketball
@@ -2349,6 +2316,83 @@ Subsite: Gym - Court 1
 </description>
       <pubDate>Fri, 19 Feb 2027 01:00:00 +0000</pubDate>
       <guid isPermaLink="false">GP-99654772</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Middle School Wrestling @ Assumption High School — Fri Feb 19, 2027 04:15 PM CST</title>
+      <description>Location:  445 Chestnut St, Wisconsin Rapids Wisconsin  54494-4894 | Ends: Fri Feb 19, 2027 09:15 PM CST | Sport: Wrestling
+Level: Boys Middle School
+Team: Bay Port High School
+Site: Assumption High School
+Subsite: East Junior High
+</description>
+      <pubDate>Fri, 19 Feb 2027 22:15:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-106218589</guid>
+    </item>
+    <item>
+      <title>[Sports] Girls Varsity Wrestling — Fri Feb 19, 2027 05:00 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Fri Feb 19, 2027 09:00 PM CST | Sport: Wrestling
+Level: Girls Varsity
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym All Courts
+</description>
+      <pubDate>Fri, 19 Feb 2027 23:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-105543357</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Basketball @ Oconto High School — Fri Feb 19, 2027 05:30 PM CST</title>
+      <description>Location:  810 Scherer Ave, Oconto WI  54153 | Ends: Fri Feb 19, 2027 07:00 PM CST | Sport: Basketball
+Level: Boys JV
+Team: Bay Port High School - JV3
+Site: Oconto Elementary School
+Subsite: Gym
+</description>
+      <pubDate>Fri, 19 Feb 2027 23:30:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-100169467</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV2 Basketball @ West De Pere High School — Fri Feb 19, 2027 05:40 PM CST</title>
+      <description>Location:  665 Grant St, De Pere WI  54115 | Ends: Fri Feb 19, 2027 07:40 PM CST | Sport: Basketball
+Level: Boys JV2
+Team: Bay Port High School
+Site: West De Pere High School
+Subsite: Fieldhouse
+</description>
+      <pubDate>Fri, 19 Feb 2027 23:40:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99650161</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Basketball @ West De Pere High School — Fri Feb 19, 2027 05:45 PM CST</title>
+      <description>Location:  665 Grant St, De Pere WI  54115 | Ends: Fri Feb 19, 2027 07:45 PM CST | Sport: Basketball
+Level: Boys JV
+Team: Bay Port High School - JV1
+Site: West De Pere High School
+Subsite: Fieldhouse
+</description>
+      <pubDate>Fri, 19 Feb 2027 23:45:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99650166</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Varsity Basketball @ West De Pere High School — Fri Feb 19, 2027 07:00 PM CST</title>
+      <description>Location:  665 Grant St, De Pere WI  54115 | Ends: Fri Feb 19, 2027 09:00 PM CST | Sport: Basketball
+Level: Boys Varsity
+Team: Bay Port High School
+Site: West De Pere High School
+Subsite: Fieldhouse
+</description>
+      <pubDate>Sat, 20 Feb 2027 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654068</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Varsity Wrestling @ Neenah High School - Varsity — Sat Feb 20, 2027 10:00 AM CST</title>
+      <description>Location:  500 Rocket Way, Neenah WI  54956 | Ends: Sat Feb 20, 2027 12:00 PM CST | Sport: Wrestling
+Level: Boys Varsity
+Team: Bay Port High School
+Site: Neenah High School
+Subsite: Competition Gym
+</description>
+      <pubDate>Sat, 20 Feb 2027 16:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-106170553</guid>
     </item>
   </channel>
 </rss>
