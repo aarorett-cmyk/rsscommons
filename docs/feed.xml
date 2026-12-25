@@ -4,13 +4,7 @@
     <title>My Merged Calendar Feed</title>
     <link></link>
     <description>Auto-generated daily from the Bay Port calendar and Arbiter sports schedule.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 18:37:46 +0000</lastBuildDate>
-    <item>
-      <title>[Bay Port] Winter Recess — Thu Dec 24, 2026 (all day)</title>
-      <description>No additional details.</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 -0600</pubDate>
-      <guid isPermaLink="false">17774979@bayport.hssdschools.org</guid>
-    </item>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:29 +0000</lastBuildDate>
     <item>
       <title>[Bay Port] Winter Recess — Fri Dec 25, 2026 (all day)</title>
       <description>No additional details.</description>
@@ -2273,6 +2267,12 @@ Subsite: Competition Gym
       <description>Ends: Sat Feb 20, 2027 11:00 PM CST</description>
       <pubDate>Sat, 20 Feb 2027 20:00:00 -0600</pubDate>
       <guid isPermaLink="false">17774642@bayport.hssdschools.org</guid>
+    </item>
+    <item>
+      <title>[Bay Port] P/T Conferences — Mon Feb 22, 2027 04:00 PM CST</title>
+      <description>Ends: Mon Feb 22, 2027 07:30 PM CST</description>
+      <pubDate>Mon, 22 Feb 2027 16:00:00 -0600</pubDate>
+      <guid isPermaLink="false">17774336@bayport.hssdschools.org</guid>
     </item>
   </channel>
 </rss>
