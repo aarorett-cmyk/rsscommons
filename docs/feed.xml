@@ -4,13 +4,7 @@
     <title>My Merged Calendar Feed</title>
     <link></link>
     <description>Auto-generated daily from the Bay Port calendar and Arbiter sports schedule.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 17:57:35 +0000</lastBuildDate>
-    <item>
-      <title>[Bay Port] Winter Recess — Sun Dec 27, 2026 (all day)</title>
-      <description>No additional details.</description>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 -0600</pubDate>
-      <guid isPermaLink="false">17774982@bayport.hssdschools.org</guid>
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 22:17:12 +0000</lastBuildDate>
     <item>
       <title>[Bay Port] Winter Recess — Mon Dec 28, 2026 (all day)</title>
       <description>No additional details.</description>
@@ -27,38 +21,6 @@ Subsite: Beaver Dam High School
 </description>
       <pubDate>Mon, 28 Dec 2026 15:00:00 +0000</pubDate>
       <guid isPermaLink="false">GP-104588185</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls JV Hockey @ Beaver Dam High School — Mon Dec 28, 2026 11:00 AM CST</title>
-      <description>Location:  500 Gould St, Beaver Dam WI  53916 | Ends: Mon Dec 28, 2026 01:00 PM CST | Sport: Hockey
-Level: Girls JV
-Team: Bay Area Ice Bears
-Site: Beaver Dam High School
-</description>
-      <pubDate>Mon, 28 Dec 2026 17:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-104588186</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys Varsity Hockey @ Muskego High School — Mon Dec 28, 2026 11:30 AM CST</title>
-      <description>Location:  5000 W Champion Drive, Grand Chute WI  54913 | Ends: Mon Dec 28, 2026 01:45 PM CST | Sport: Hockey
-Level: Boys Varsity
-Team: Bay Area Storm
-Site: Champion Center
-Subsite: Main Rink
-</description>
-      <pubDate>Mon, 28 Dec 2026 17:30:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-101110923</guid>
-    </item>
-    <item>
-      <title>[Sports] Boys JV Hockey @ Muskego High School — Mon Dec 28, 2026 02:15 PM CST</title>
-      <description>Location:  5000 W Champion Drive, Grand Chute WI  54913 | Ends: Mon Dec 28, 2026 04:15 PM CST | Sport: Hockey
-Level: Boys JV
-Team: Bay Area Storm
-Site: Champion Center
-Subsite: Seasonal Rink
-</description>
-      <pubDate>Mon, 28 Dec 2026 20:15:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-101110946</guid>
     </item>
     <item>
       <title>[Bay Port] Winter Recess — Tue Dec 29, 2026 (all day)</title>
@@ -2279,6 +2241,45 @@ Subsite: Competition Gym
       <description>No additional details.</description>
       <pubDate>Thu, 25 Feb 2027 00:00:00 -0600</pubDate>
       <guid isPermaLink="false">17774046@bayport.hssdschools.org</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV2 Basketball vs Sheboygan North High School — Thu Feb 25, 2027 05:40 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Thu Feb 25, 2027 07:40 PM CST | Sport: Basketball
+Level: Boys JV2
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Court 4
+</description>
+      <pubDate>Thu, 25 Feb 2027 23:40:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99650168</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys JV Basketball vs Sheboygan North High School — Thu Feb 25, 2027 05:45 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Thu Feb 25, 2027 07:45 PM CST | Sport: Basketball
+Level: Boys JV
+Team: Bay Port High School - JV1
+Site: Bay Port High School
+Subsite: Gym - Court 1
+</description>
+      <pubDate>Thu, 25 Feb 2027 23:45:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99650174</guid>
+    </item>
+    <item>
+      <title>[Sports] Boys Varsity Basketball vs Sheboygan North High School — Thu Feb 25, 2027 07:00 PM CST</title>
+      <description>Location:  2710 Lineville Rd, Green Bay WI  54313 | Ends: Thu Feb 25, 2027 09:00 PM CST | Sport: Basketball
+Level: Boys Varsity
+Team: Bay Port High School
+Site: Bay Port High School
+Subsite: Gym - Court 1
+</description>
+      <pubDate>Fri, 26 Feb 2027 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">GP-99654070</guid>
+    </item>
+    <item>
+      <title>[Bay Port] No School — Fri Feb 26, 2027 (all day)</title>
+      <description>No additional details.</description>
+      <pubDate>Fri, 26 Feb 2027 00:00:00 -0600</pubDate>
+      <guid isPermaLink="false">17774559@bayport.hssdschools.org</guid>
     </item>
   </channel>
 </rss>
