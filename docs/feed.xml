@@ -4,24 +4,7 @@
     <title>My Merged Calendar Feed</title>
     <link></link>
     <description>Auto-generated daily from the Bay Port calendar and Arbiter sports schedule.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 22:17:12 +0000</lastBuildDate>
-    <item>
-      <title>[Bay Port] Winter Recess — Mon Dec 28, 2026 (all day)</title>
-      <description>No additional details.</description>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 -0600</pubDate>
-      <guid isPermaLink="false">17774983@bayport.hssdschools.org</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls Varsity Hockey @ Beaver Dam High School — Mon Dec 28, 2026 09:00 AM CST</title>
-      <description>Location:  500 Gould St, Beaver Dam WI  53916 | Ends: Mon Dec 28, 2026 06:00 PM CST | Sport: Hockey
-Level: Girls Varsity
-Team: Bay Area Ice Bears
-Site: Beaver Dam High School
-Subsite: Beaver Dam High School
-</description>
-      <pubDate>Mon, 28 Dec 2026 15:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-104588185</guid>
-    </item>
+    <lastBuildDate>Tue, 29 Dec 2026 19:50:55 +0000</lastBuildDate>
     <item>
       <title>[Bay Port] Winter Recess — Tue Dec 29, 2026 (all day)</title>
       <description>No additional details.</description>
@@ -49,16 +32,6 @@ Subsite: Beaver Dam High School
 </description>
       <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
       <guid isPermaLink="false">GP-104588219</guid>
-    </item>
-    <item>
-      <title>[Sports] Girls JV Hockey @ Beaver Dam High School — Tue Dec 29, 2026 11:00 AM CST</title>
-      <description>Location:  500 Gould St, Beaver Dam WI  53916 | Ends: Tue Dec 29, 2026 01:00 PM CST | Sport: Hockey
-Level: Girls JV
-Team: Bay Area Ice Bears
-Site: Beaver Dam High School
-</description>
-      <pubDate>Tue, 29 Dec 2026 17:00:00 +0000</pubDate>
-      <guid isPermaLink="false">GP-104588220</guid>
     </item>
     <item>
       <title>[Sports] Boys Varsity Hockey @ New Richmond High School — Tue Dec 29, 2026 04:30 PM CST</title>
